@@ -19,7 +19,7 @@ Catálogo central de acesso às ferramentas de Engenharia de Manutenção, PCM e
 | Planejamento e componentes | PM Forecast — Mapa de 52 Semanas | Aguardando URL |
 | Engenharia e documentação | Histórico de Manutenção SAP | GitHub Pages |
 | Engenharia e documentação | GMining Reports | GitHub Pages |
-| Engenharia e documentação | Instruções de Trabalho | Migração pendente |
+| Engenharia e documentação | Instruções de Trabalho | GitHub Pages |
 | Segurança e liderança | SLI Intelligence | URL Apps Script fornecida |
 
 Links cadastrados não representam validação em tempo real de disponibilidade, permissões ou homologação.
@@ -37,7 +37,7 @@ Links cadastrados não representam validação em tempo real de disponibilidade,
 
 O catálogo está na constante `APPS` de `index.html`. Cada item possui ID único, grupo, nome, ícone, plataforma, descrição, palavras-chave, URL e, quando necessário, motivo da pendência. Para ativar um cartão, substituir `url:null` pela URL HTTPS autorizada e remover `pendingReason`. Não é necessário modificar o layout. Os contadores são recalculados automaticamente.
 
-As entradas `components`, `pm-hourmeters` e `pm-52weeks` estão reservadas para os futuros endereços Apps Script. A entrada `work-instructions` está reservada para a ferramenta após migração e publicação.
+As entradas `components`, `pm-hourmeters` e `pm-52weeks` estão reservadas para os futuros endereços Apps Script. A entrada `work-instructions` aponta para a edição corporativa publicada pelo GitHub Pages.
 
 ## Publicação e testes
 
@@ -51,4 +51,4 @@ Este repositório é público. O portal divulga somente os endereços aprovados 
 
 ## Histórico
 
-- 1.0.0 — Catálogo piloto com 11 ferramentas, sete endereços cadastrados e quatro pendências, incluindo os dois painéis do PM Forecast.
+- 1.0.0 — Catálogo piloto com 11 ferramentas, oito endereços cadastrados e três pendências (Components e os dois painéis do PM Forecast).
