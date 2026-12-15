@@ -15,8 +15,8 @@ Catálogo central de acesso às ferramentas de Engenharia de Manutenção, PCM e
 | Monitoramento de condição | Fault Intelligence — edição GMining | GitHub Pages, subdiretório gmining/ |
 | Monitoramento de condição | CBM | GitHub Pages |
 | Planejamento e componentes | Controle de Componentes | Aguardando URL |
-| Planejamento e componentes | PM Forecast — Horímetros | Aguardando URL |
-| Planejamento e componentes | PM Forecast — Mapa de 52 Semanas | Aguardando URL |
+| Planejamento e componentes | PM Forecast — Horímetros | URL Apps Script fornecida |
+| Planejamento e componentes | PM Forecast — Mapa de 52 Semanas | URL Apps Script fornecida |
 | Engenharia e documentação | Histórico de Manutenção SAP | GitHub Pages |
 | Engenharia e documentação | GMining Reports | GitHub Pages |
 | Engenharia e documentação | Instruções de Trabalho | GitHub Pages |
@@ -37,7 +37,7 @@ Links cadastrados não representam validação em tempo real de disponibilidade,
 
 O catálogo está na constante `APPS` de `index.html`. Cada item possui ID único, grupo, nome, ícone, plataforma, descrição, palavras-chave, URL e, quando necessário, motivo da pendência. Para ativar um cartão, substituir `url:null` pela URL HTTPS autorizada e remover `pendingReason`. Não é necessário modificar o layout. Os contadores são recalculados automaticamente.
 
-As entradas `components`, `pm-hourmeters` e `pm-52weeks` estão reservadas para os futuros endereços Apps Script. A entrada `work-instructions` aponta para a edição corporativa publicada pelo GitHub Pages.
+A entrada `components` está reservada para o futuro endereço Apps Script. As entradas `pm-hourmeters` e `pm-52weeks` apontam para os painéis implantados do PM Forecast. A entrada `work-instructions` aponta para a edição corporativa publicada pelo GitHub Pages.
 
 ## Publicação e testes
 
@@ -51,4 +51,4 @@ Este repositório é público. O portal divulga somente os endereços aprovados 
 
 ## Histórico
 
-- 1.0.0 — Catálogo piloto com 11 ferramentas, oito endereços cadastrados e três pendências (Components e os dois painéis do PM Forecast).
+- 1.0.0 — Catálogo piloto com 11 ferramentas, dez endereços cadastrados e uma pendência (Components).
