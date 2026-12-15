@@ -41,7 +41,7 @@ As entradas `components`, `pm-hourmeters` e `pm-52weeks` estão reservadas para 
 
 ## Publicação e testes
 
-O arquivo `index.html` é a página inicial; não requer build. Usar GitHub Pages com fonte branch main, pasta / (root), caso a publicação ainda não esteja configurada. Se a fonte estiver configurada para GitHub Actions, configurar a publicação estática por workflow em vez de misturar os dois modos.
+O arquivo `index.html` é a página inicial; não requer build. A publicação utiliza GitHub Actions, pelo workflow `.github/workflows/pages.yml`. Em Settings → Pages, manter Source = GitHub Actions. Alterações em `index.html` ou no workflow na branch `main` disparam a publicação; também é possível executar manualmente em Actions → Deploy GMining Link to GitHub Pages → Run workflow. Apenas `index.html` é incluído no artefato público.
 
 Antes de divulgar, validar a abertura do portal e de cada link, a navegação no celular, a busca, os filtros e os acessos às aplicações com usuários autorizados.
 
