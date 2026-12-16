@@ -25,3 +25,11 @@ Engenharia de Performance — Manutenção de Mina — Pedro Rodrigues e Marcos 
 - Informe nome, setor e e-mail corporativo.
 - Indique o aplicativo, finalidade e perfil necessário.
 - Aguarde a orientação e liberação conforme procedimento da área.
+
+## Documentação oficial e treinamentos
+
+- [Guia interativo e treinamentos SIS 2.0 — Riggs Cat](https://riggscat.com/sis2/) — Recursos de navegação e treinamento de distribuidor Caterpillar.
+- [Treinamento SIS — Sotreq](https://www.sotreq.com.br/sis-service-information-system) — Informações do treinamento presencial/contratado; consulte disponibilidade.
+- [Perguntas frequentes SIS e SIS2GO](https://shop.cat.com/pt/macallister/help/faq) — Orientações em português sobre o acesso e as versões.
+
+A literatura técnica dos equipamentos e alguns treinamentos exigem acesso autorizado. Confirme a série do equipamento e a revisão aplicável.

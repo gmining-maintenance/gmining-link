@@ -25,3 +25,9 @@ Coordenação de Controle de Mina — Solicitar à Coordenação
 - Informe nome, setor, e-mail corporativo e necessidade operacional.
 - Solicite o perfil MS4M adequado.
 - Use somente a rede corporativa autorizada.
+
+## Documentação oficial e treinamentos
+
+- [Control4Miners (C4M) — site oficial](https://portal.ms4m.com/pt-br/nossos-sistemas/c4m/) — Apresentação dos sistemas para gerenciamento de frota e informações comerciais.
+
+Não foi localizado um manual operacional público completo. Solicite ao Controle de Mina o treinamento e a documentação da versão implantada.

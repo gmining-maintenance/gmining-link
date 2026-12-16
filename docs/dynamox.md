@@ -25,3 +25,10 @@ Engenharia de Performance — encaminhamento sugerido — Pedro Rodrigues e Marc
 - Confirme com a Engenharia quem administra os acessos Dynamox.
 - Informe escopo e finalidade do monitoramento.
 - O responsável formal pelo acesso ainda não foi confirmado.
+
+## Documentação oficial e treinamentos
+
+- [Central de ajuda Dynamox](https://support.dynamox.net/) — Manuais, treinamentos, fichas técnicas e boas práticas.
+- [Manual DynaPredict — Plataforma Web, versão 4 (PDF)](https://content.support.dynamox.net/wp-content/uploads/2024/07/Manual-da-Plataforma-Web-julho-2024.pdf) — Manual público em português, de julho de 2024.
+
+Verifique as revisões mais recentes na central de ajuda e os recursos habilitados para o site.

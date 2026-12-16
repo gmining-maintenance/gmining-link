@@ -29,3 +29,10 @@ Recursos Humanos (RH) — Contatar o RH
 - Informe o sistema desejado e a dificuldade ou necessidade de acesso.
 - Utilize o canal interno oficial de RH.
 - Não encaminhe senhas ou dados pessoais desnecessários.
+
+## Documentação oficial e treinamentos
+
+- [Painel de Gestão — gestão de férias](https://documentacao.senior.com.br/seniorxplatform/manual-do-usuario/hcm/painel-gestao/gestao-de-ferias/) — Manual oficial de gestão de férias.
+- [Painel de Gestão — resumo do liderado](https://documentacao.senior.com.br/seniorxplatform/manual-do-usuario/hcm/painel-gestao/informacoes-do-liderado/resumo-liderado/) — Consulta de informações dos colaboradores sob responsabilidade do gestor.
+
+Os módulos e informações disponíveis dependem do perfil autorizado pelo RH. Trate dados pessoais e salariais como confidenciais.
