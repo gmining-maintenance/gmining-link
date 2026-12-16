@@ -1,6 +1,6 @@
 # GMining Link — Portal de aplicativos
 
-**Versão 1.2.0 · Piloto · Manutenção de Mina — Tocantinzinho**
+**Versão 1.3.0 · Piloto · Manutenção de Mina — Tocantinzinho**
 
 Catálogo central de acesso, orientação de utilização e encaminhamento de solicitações de acesso aos aplicativos da manutenção e aos sistemas corporativos relacionados.
 
@@ -10,9 +10,9 @@ Catálogo central de acesso, orientação de utilização e encaminhamento de so
 
 - Grade responsiva com todos os 22 aplicativos, sem busca, filtros ou dashboard de implementação.
 - Clique na área principal de um cartão para abrir o sistema em nova aba.
-- **Instruções:** apresentação de quatro slides com finalidade, funções, fluxo de uso e cuidados. Os guias internos são baseados nos READMEs; CBM considera também sua interface de apresentação. PM Forecast possui orientações provisórias, pois está em revisão. Sistemas externos possuem orientações introdutórias, não manuais homologados.
+- **Instruções:** página individual com identidade do portal, aberta em nova aba, com finalidade, uso, cuidados e orientação de acesso. Os guias estão em `docs/`; cópias dos READMEs públicos ficam em `docs/references/`. Documentos de repositórios privados não são publicados integralmente sem revisão e autorização. PM Forecast permanece provisório.
 - **Pedir acesso:** janela com área responsável, orientações e requisitos de solicitação. Não envia mensagem, abre chamado, cria usuário ou concede permissão.
-- Navegação por botões, indicadores de slide e setas do teclado; Escape fecha a janela.
+- Escape fecha a janela de orientação de acesso.
 - Logotipo corporativo preservado. HTML/CSS/JS nativos, sem backend ou bibliotecas externas.
 
 ## 2. Catálogo e encaminhamento de acesso
@@ -34,15 +34,15 @@ O arquivo `index.html` contém os cartões estáticos, estilos e as constantes J
 
 Para incluir ou modificar um aplicativo:
 
-1. Atualize o cartão identificado por `data-app`, seu link principal e seus dois botões com o mesmo `data-id`.
-2. Atualize a entrada correspondente em `GUIDES`, incluindo nome, URL, categoria, chave do responsável, slides e referência documental quando disponível.
+1. Atualize o cartão identificado por `data-app`, seu link principal e o link de instruções em `docs/<id>.html` e o botão de acesso, quando aplicável.
+2. Atualize a entrada correspondente em `GUIDES`, incluindo nome, URL, categoria, chave do responsável, orientações de acesso e referência documental. Atualize também `docs/<id>.html` e `docs/<id>.md`.
 3. Confira a política em `OWNERS`; não presuma responsáveis ainda não confirmados.
-4. Verifique abertura do link, ambos os modais, navegação entre slides, fechamento, teclado e layout móvel.
+4. Verifique abertura do link, página de instruções, modal de acesso, fechamento, teclado e layout móvel.
 5. Faça commit na branch main e verifique a publicação.
 
 ## 4. Publicação
 
-O portal é estático, sem build. O workflow `.github/workflows/pages.yml` publica `index.html` via GitHub Actions. Em Settings → Pages, manter Source = GitHub Actions. A publicação não altera os sistemas de destino.
+O portal é estático, sem build. O workflow `.github/workflows/pages.yml` publica `index.html` e `docs/` via GitHub Actions. Em Settings → Pages, manter Source = GitHub Actions. A publicação não altera os sistemas de destino.
 
 ## 5. Segurança e limitações
 
@@ -57,3 +57,5 @@ Os guias são material de orientação, não substituem procedimentos aprovados,
 - 1.0.0 — Catálogo piloto de 11 ferramentas, com busca e filtros.
 - 1.1.0 — Grade única compacta, sem busca, filtros ou contadores.
 - 1.2.0 — 22 aplicativos, 44 botões de orientação e 88 slides, com encaminhamento por área. Sintaxe e renderização simulada dos modais verificadas; homologação visual e acesso real aos sistemas pendentes.
+
+- 1.3.0 — Guias individuais em nova aba; correção da finalidade de Senior X e Gestão de Ponto; referências públicas locais e documentação por aplicativo.

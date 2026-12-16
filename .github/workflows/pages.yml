@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'docs/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -33,7 +34,9 @@ jobs:
         run: |
           mkdir -p _site
           test -s index.html
+          test -s docs/guide.css
           cp index.html _site/index.html
+          cp -R docs _site/docs
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
