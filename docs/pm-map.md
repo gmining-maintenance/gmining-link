@@ -1,26 +1,32 @@
 # PM Forecast — Mapa de 52 Semanas
 
-Planejamento de serviços preventivos e visualização do horizonte de 52 semanas.
+Gestão de preventivas e Service Accuracy, previsão de ciclos, utilização média, custos anuais, cronograma semanal e kits de preventiva.
 
 ## Finalidade
 
-- Visualização do horizonte de 52 semanas das preventivas.
-- O aplicativo está em revisão; este guia é provisório.
+- Ferramenta funcional para gestão das manutenções preventivas e acompanhamento de Service Accuracy no horizonte de 52 semanas.
+- Integra gestão dos ciclos de manutenção, previsão de serviços e utilização média dos ativos.
 
-## Consultar previsão
+## Identificar últimas preventivas
 
-- Selecione frota ou ativo nos controles disponíveis. Observe a distribuição dos serviços previstos no horizonte.
-- Confira a atualização dos horímetros e planos.
+- Ingere listas de ordens SAP exportadas de IW38 ou IW39 para identificar as últimas preventivas.
+- Confira o vínculo com o equipamento, o serviço registrado e a qualidade dos dados antes de utilizar o histórico para previsão.
 
-## Programar
+## Prever próximos ciclos
 
-- Compare previsão com capacidade, materiais, janelas operacionais e disponibilidade.
-- Alinhe PCM e Operação; confirme programação no processo oficial SAP.
+- Consulte os horímetros, a utilização média dos ativos e os ciclos preventivos cadastrados.
+- Visualize a distribuição dos vencimentos e serviços previstos nas próximas semanas. Acompanhe a aderência da execução às previsões por meio do Service Accuracy.
 
-## Em revisão
+## Planejar preventivas
 
-- A versão cumulativa tem homologação pendente na documentação.
-- Previsão não é prova de execução. Confirme as regras e a versão implantada com a Engenharia.
+- Use o mapa para avaliar necessidades de execução, recursos, materiais e janelas operacionais.
+- Alinhe PCM e Operação; previsão não equivale a execução e não substitui a programação oficial.
+
+## Analisar custos e exportar
+
+- Consulte os gráficos de custo anual das preventivas.
+- Exporte em Excel o cronograma semanal previsto para apoiar o planejamento.
+- Exporte os kits de preventiva cadastrados para apoiar o aprovisionamento e a organização dos materiais.
 
 ## Acesso e suporte
 

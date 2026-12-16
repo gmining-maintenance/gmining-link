@@ -1,11 +1,11 @@
 # Controle de Componentes
 
-Histórico de instalações, remoções, reformas, horímetros e vida consumida dos componentes.
+Gestão do ciclo de vida dos componentes: instalações, remoções, reformas, vida consumida e planejamento de PCRs.
 
 ## Finalidade
 
-- Rastreia componentes individuais ao longo de aplicações, movimentações e reformas.
-- Apoia PCR e reparáveis, complementando o SAP PM/MM.
+- Gerencia o ciclo de vida dos componentes, com rastreabilidade individual ao longo de aplicações, movimentações e reformas.
+- Apoia o planejamento de PCRs (substituições planejadas de componentes) e a gestão de reparáveis, complementando os registros SAP PM/MM.
 
 ## Consultar e cadastrar
 

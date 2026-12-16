@@ -1,26 +1,31 @@
 # PM Forecast — Horímetros
 
-Painel de acompanhamento dos horímetros e apoio ao controle de preventivas.
+Gestão, ingestão, auditoria e lançamento manual de horímetros, com registro de preventivas encerradas pelos controladores.
 
 ## Finalidade
 
-- Painel de controle diário de horímetros e apoio à previsão de preventivas.
-- O PM Forecast está em revisão; este guia é provisório.
+- Ferramenta funcional de gestão dos horímetros da frota e apoio ao controle das manutenções preventivas.
+- Permite ingerir, auditar e inserir leituras manualmente, além de registrar preventivas encerradas.
 
-## Consultar leituras
+## Ingestão e auditoria
 
-- Identifique equipamento, data, horímetro e fonte conforme a versão implantada.
-- Verifique leituras ausentes, antigas ou divergentes antes de utilizar.
+- Carregue as leituras disponíveis e confira equipamento, data, horímetro e fonte.
+- Identifique leituras ausentes, desatualizadas ou divergentes. Valide inconsistências antes de utilizar os valores na programação.
 
-## Apoiar planejamento
+## Inserção manual
 
-- Use horímetros validados como referência para o cálculo de vencimentos e a programação.
-- Concilie os resultados com os planos SAP e encaminhe inconsistências à Engenharia.
+- Registre manualmente leituras quando necessário, conferindo equipamento, data e valor do horímetro.
+- Use apenas informações verificadas e siga os controles internos de qualidade de dados.
 
-## Em revisão
+## Encerramento de preventivas
 
-- O README registra versões com ETL, calendário e outras melhorias em reconciliação.
-- Não se presume disponibilidade ou homologação de todas as funções das branches. Confirme a versão com a Engenharia.
+- Os controladores responsáveis pelo encerramento das preventivas podem registrar no aplicativo as preventivas efetivamente encerradas.
+- Confirme os dados do serviço e o horímetro aplicável antes de registrar. Mantenha a consistência com o processo oficial de manutenção.
+
+## Integração com o planejamento
+
+- Horímetros e registros de preventivas atualizados sustentam a previsão de próximos ciclos no PM Forecast.
+- Encaminhe divergências à Engenharia e ao Planejamento.
 
 ## Acesso e suporte
 

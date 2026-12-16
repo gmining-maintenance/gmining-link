@@ -1,11 +1,11 @@
 # CBM — Monitoramento de Condição
 
-Portal de implantação de CBM, maturidade, requisitos, planos de ação e acompanhamento das frentes de trabalho.
+Gestão do projeto de implantação do monitoramento de condição: requisitos, maturidade, planos de ação, cronograma e progresso das frentes.
 
 ## Finalidade
 
-- Apresentação viva do plano de implantação de 12 vertentes de monitoramento de condições.
-- Expõe recursos conhecidos, panorama, pacotes de implantação e progresso, não executa medições.
+- Ferramenta de gestão do projeto de implantação das 12 vertentes de monitoramento de condição (CBM).
+- Consolida recursos, requisitos, ações, responsáveis, prazos e maturidade das frentes de implantação. Não é uma ferramenta de coleta ou execução de medições.
 
 ## Navegar
 
