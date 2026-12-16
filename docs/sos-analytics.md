@@ -1,11 +1,11 @@
 # SOS Analytics
 
-Indicadores de tratativa, análises de confiabilidade e Farol SOS para acompanhamento da condição laboratorial.
+Painel de visualização dos dados SOS, com indicadores, análises gráficas, acompanhamento das tratativas e Farol SOS.
 
 ## Finalidade
 
-- Utiliza a mesma base do Operacional para medir pendências e condição laboratorial.
-- É ferramenta analítica; não permite editar laudos ou tratativas.
+- Disponibiliza diferentes visualizações dos dados da mesma base SOS: indicadores de tratativas, análises de condição laboratorial, gráficos e Farol SOS.
+- É um painel de consulta e análise, não de edição de laudos ou registro de tratativas; utilize SOS Operacional para essas atividades.
 
 ## Visão operacional
 

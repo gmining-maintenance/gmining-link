@@ -1,10 +1,10 @@
 # Histórico de Manutenção SAP
 
-Exploração local de exportações SAP para análise de notas, ordens e histórico de manutenção.
+Protótipo funcional em aprimoramento para investigar o histórico de manutenção, notas, ordens e materiais a partir de exportações SAP.
 
 ## Finalidade
 
-- Explora exportações SAP para cruzar ordens, notas, ativos, locais e reservas.
+- Protótipo que já foi utilizado em análises e está em aprimoramento. Explora exportações SAP para cruzar ordens, notas, ativos, locais e reservas.
 - A análise de rodante distingue candidatos a troca, reparos e inspeções.
 
 ## Carregar dados

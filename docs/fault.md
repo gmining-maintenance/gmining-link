@@ -1,10 +1,10 @@
 # Fault Intelligence
 
-Triagem e exploração de alarmes e códigos de falha do VisionLink. Edição GMining de avaliação.
+Análise de alarmes e códigos de falha do VisionLink para triagem, investigação e comparação por ativo. Primeira versão funcional.
 
 ## Finalidade
 
-- Triagem exploratória de códigos de falha e alarmes do VisionLink. Edição GMining de avaliação, não diagnóstico homologado.
+- Primeira versão funcional para triagem, exploração e investigação de códigos de falha e alarmes do VisionLink. Apoia o diagnóstico, mas não substitui a validação técnica.
 - Dados de demonstração são sintéticos; arquivos operacionais são processados localmente.
 
 ## Importar e filtrar
