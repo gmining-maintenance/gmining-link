@@ -30,4 +30,4 @@ Almoxarifado — Solicitar à equipe responsável
 
 - [Manual do usuário GTFrota Web v3.5.0.19 — PDF](https://www.excelft.com/manuais/arquivos/GTF-Manual-do-Usuario.pdf#page=1) — Manual da Excel Fueling Technologies com cadastros, relatórios, abastecimentos e outros recursos.
 
-O conteúdo do manual foi localizado no site do fornecedor; o download integral não pôde ser verificado. Confirme a versão e os módulos habilitados.
+O manual completo está disponível em PDF no site do fornecedor. Consulte a versão e os módulos aplicáveis à sua operação.
