@@ -4,7 +4,7 @@ Elaboração de instruções complementares às ordens SAP, com interpretação 
 
 ## Finalidade
 
-- Auxilia os planejadores na elaboração de instruções de execução complementares às notas e ordens de manutenção SAP.
+- Ferramenta funcional que auxilia os planejadores na elaboração de instruções de execução complementares às notas e ordens de manutenção SAP.
 - Decompõe heuristicamente os textos das notificações criadas pelos inspetores, organizando achados, escopo do trabalho, peças e mão de obra em uma instrução estruturada.
 - Organiza evidências e versões de instrução para planejamento e execução.
 

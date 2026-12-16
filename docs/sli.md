@@ -1,15 +1,15 @@
 # SLI Intelligence
 
-Safety Leadership Interactions: acompanhamento de metas e indicadores de liderança em segurança.
+Acompanhamento de metas e indicadores de interações de segurança da liderança (SLI), com consulta à base oficial da Segurança em modo somente leitura.
 
 ## Finalidade
 
-- Acompanha quantitativamente as interações de segurança da liderança por competência, líder, turma e setor.
-- A planilha oficial da Segurança é consultada sem alterações.
+- Ferramenta funcional para acompanhamento quantitativo das interações de segurança da liderança por competência, líder, turma e setor.
+- Consulta a base oficial da Segurança em modo somente leitura: não altera registros, metas ou cadastros de origem.
 
 ## Operacional
 
-- Atualize a base, escolha referência temporal (envio/ocorrência), período, setor e universo.
+- Atualize a consulta aos dados e escolha a referência temporal (envio/ocorrência), período, setor e universo.
 - Consulte realizado, metas, atingimento e pendência; use carteira individual e gráficos por turma.
 - Metas e turmas vêm do cadastro oficial mensal, sem atribuição presumida.
 

@@ -4,7 +4,7 @@ Elaboração de relatórios técnicos de manutenção, inspeções com evidênci
 
 ## Finalidade
 
-- Editor offline-first para elaborar relatórios técnicos de manutenção, inspeções com evidências fotográficas e checklists por modelo de equipamento.
+- Ferramenta funcional, offline-first, para elaborar relatórios técnicos de manutenção, inspeções com evidências fotográficas e checklists por modelo de equipamento.
 - Permite organizar os achados de campo e gerar documentos técnicos para registro e compartilhamento autorizado.
 
 ## Preparar
