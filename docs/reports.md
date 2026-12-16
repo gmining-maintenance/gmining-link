@@ -1,11 +1,11 @@
 # GMining Reports
 
-Elaboração de relatórios técnicos, inspeções, checklists e documentos de campo.
+Elaboração de relatórios técnicos de manutenção, inspeções com evidências fotográficas e checklists por modelo de equipamento.
 
 ## Finalidade
 
-- Editor offline-first de relatórios, inspeções e checklists com evidências fotográficas.
-- Permite gerar documentos de campo e relatórios técnicos.
+- Editor offline-first para elaborar relatórios técnicos de manutenção, inspeções com evidências fotográficas e checklists por modelo de equipamento.
+- Permite organizar os achados de campo e gerar documentos técnicos para registro e compartilhamento autorizado.
 
 ## Preparar
 
