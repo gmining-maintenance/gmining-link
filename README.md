@@ -8,7 +8,7 @@ Catálogo central de acesso, orientação de utilização e encaminhamento de so
 
 ## 1. Interface e funcionamento
 
-- Grade responsiva com todos os 23 aplicativos, sem busca, filtros ou dashboard de implementação.
+- Grade responsiva com todos os 24 aplicativos, sem busca, filtros ou dashboard de implementação.
 - Clique na área principal de um cartão para abrir o sistema em nova aba.
 - **Instruções:** página individual com identidade do portal, aberta em nova aba, com finalidade, uso, cuidados e orientação de acesso. Os guias estão em `docs/`; cópias dos READMEs públicos ficam em `docs/references/`. Para os sistemas externos, cada página de ajuda reúne referências a manuais, centrais de documentação e treinamentos oficiais ou de distribuidores autorizados, abertas em nova aba; não são republicados manuais de terceiros. Documentos de repositórios privados não são publicados integralmente sem revisão e autorização. Os dois módulos PM Forecast estão funcionais; as orientações refletem os recursos confirmados.
 - **Pedir acesso:** janela com área responsável, orientações e requisitos de solicitação. Não envia mensagem, abre chamado, cria usuário ou concede permissão.
@@ -22,6 +22,7 @@ Catálogo central de acesso, orientação de utilização e encaminhamento de so
 | SOS Operacional, SOS Analytics, Controle de Componentes, PM Forecast — Horímetros, PM Forecast — Mapa de 52 Semanas e SLI Intelligence | Engenharia de Performance da Manutenção de Mina — Pedro Rodrigues e Marcos Sobrinho |
 | Fault Intelligence, CBM, Histórico de Manutenção SAP, GMining Reports e Instruções de Trabalho | Páginas públicas sem login próprio; acesso aos dados de origem sujeito às permissões corporativas. Suporte sugerido: Engenharia de Performance |
 | VisionLink, SIS 2.0, My Sandvik e Klinge TTC Web | Engenharia de Performance da Manutenção de Mina — Pedro Rodrigues e Marcos Sobrinho |
+| Cronograma de Manutenção | Encaminhamento inicial sugerido à Engenharia de Performance; responsável formal a confirmar |
 | Gestão Integrada de Material Rodante | Encaminhamento inicial sugerido à Engenharia de Performance; responsável formal a confirmar |
 | Dynamox | Encaminhamento inicial sugerido à Engenharia de Performance; responsável formal a confirmar |
 | MS4M | Coordenação de Controle de Mina |
